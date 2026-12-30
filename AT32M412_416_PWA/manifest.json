@@ -1,7 +1,7 @@
 {
-  "name": "AT32M412/M416 交互式硬件学习系统",
+  "name": "AT32M412/M416 交互式硬件学习系统 (RM V2.02)",
   "short_name": "AT32学习",
-  "description": "AT32M412/M416 全 24 章 93 模块交互式硬件动画与寄存器学习系统（支持完全离线运行）",
+  "description": "AT32M412/M416 全 24 章 93 模块交互式硬件动画、寄存器控制台与工程计算器（RM V2.02 精校版 v3.0 · 支持完全离线）",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
